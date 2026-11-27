@@ -1,0 +1,56 @@
+# GDAA 2000 – Data Mining Fundamentals (Winter 2027)
+# Course environment. Build it with Miniforge:
+#   conda env create -f environment.yml
+#   conda activate gdaa2000
+# Rebuild after changes:
+#   conda env update -f environment.yml --prune
+#
+# Versions are pinned to the build tested on Windows on 2026-11-27, so every
+# student gets the same packages. Their dependencies are resolved by conda.
+
+name: gdaa2000
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.12.16
+
+  # Core data handling
+  - numpy=2.5.5
+  - pandas=3.1.1
+  - pyarrow=26.0.1          # Parquet and GeoParquet
+
+  # Vector and raster data
+  - geopandas=1.2.0
+  - pyogrio=0.13.0          # fast vector I/O (GeoPandas default engine)
+  - shapely=2.2.0
+  - pyproj=3.8.0
+  - rasterio=1.5.2
+  - rioxarray=0.23.0
+  - xarray=2026.9.0
+  - rasterstats=0.21.0      # zonal statistics
+
+  # Imagery search and loading (Sentinel-2 via STAC)
+  - pystac-client=0.9.1
+  - odc-stac=0.5.3
+
+  # Machine learning
+  - scikit-learn=1.9.1      # includes HDBSCAN, quantile gradient boosting
+  - imbalanced-learn=0.14.2
+  - shap=0.52.0
+
+  # Spatial weights, autocorrelation and regionalization (PySAL)
+  - libpysal=4.15.1
+  - esda=2.10.0
+  - spopt=0.8.0
+
+  # Plotting and maps
+  - matplotlib=3.11.2
+  - mapclassify=2.11.0      # classification schemes for choropleths
+  - contextily=1.7.1        # basemap tiles
+  - folium=1.0.0            # GeoDataFrame.explore() interactive maps
+
+  # Project paths and notebooks in VS Code
+  - pyprojroot=0.3.0
+  - ipykernel=7.4.0
+  - nbconvert=7.17.2        # run notebooks top to bottom from the terminal (testing)

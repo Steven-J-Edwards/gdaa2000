@@ -1,0 +1,18 @@
+# Allow-list: this folder's git remote is the PUBLIC course repository.
+# Ignore everything, then allow back only what students may see at any time.
+/*
+!/.gitignore
+!/README.md
+!/environment.yml
+!/figures/
+!/hosted/
+
+# Never publish solutions, even if one lands in an allowed folder by mistake
+*_solution*
+
+# Housekeeping
+.ipynb_checkpoints/
+__pycache__/
+*.aux.xml
+Thumbs.db
+desktop.ini
