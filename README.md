@@ -6,7 +6,10 @@ Course files for GDAA 2000 in the Geospatial Data Analytics program, Centre of G
 
 All Python work in this course runs in one conda environment called `gdaa2000`. It's separate from ArcGIS Pro's own Python environment, so a broken install never breaks Pro.
 
-1. **Install Miniforge** (Windows x86_64 installer) from <https://conda-forge.org/download/>. Install it just for you, and accept the defaults.
+1. **Install Miniforge** from <https://conda-forge.org/download/>. On that page, find the **Windows** box (outlined in red below) and click **x86_64** to download the installer. Run it, install it just for you, and accept the defaults.
+
+   <img src="figures/miniforge_download.png" alt="The conda-forge download page, with the Windows x86_64 installer outlined in red" width="480">
+
 2. **Make your course project folder**, for example `C:\gdaa2000_w27\`, outside OneDrive. Put [`environment.yml`](environment.yml) in it.
 3. **Open Miniforge Prompt**, move into the folder and build the environment:
 
